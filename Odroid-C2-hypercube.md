@@ -12,5 +12,5 @@
          make;
          sudo make install;
          sudo modprobe 8812au```
-* **4€** USB-DC Plug Cable 2.5x0.8mm (Hardkernel) USB to DC Plug-Inner diameter 0.8mm http://rlx.sk/en/adapter-reduction-socket/3630-usb-dc-plug-cable-25x08mm-hardkernel-usb-to-dc-plug-inner-diameter-08mm.html?search_query=odroid+c2&results=81
+* (optional, you can use microUSB as power cable) 4€ USB-DC Plug Cable 2.5x0.8mm (Hardkernel) USB to DC Plug-Inner diameter 0.8mm http://rlx.sk/en/adapter-reduction-socket/3630-usb-dc-plug-cable-25x08mm-hardkernel-usb-to-dc-plug-inner-diameter-08mm.html?search_query=odroid+c2&results=81
 * (for 1.15GBP!!! @ ebay) 5V 2A EU Plug Wall Charger USB 
