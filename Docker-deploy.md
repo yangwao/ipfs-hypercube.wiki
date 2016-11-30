@@ -4,6 +4,8 @@ sudo make build
 sudo make binary 
 
 
+http://forum.odroid.com/viewtopic.php?f=140&t=22671
+
 wget -qO- https://get.docker.com/ | sh
 sudo usermod -aG docker root
 
