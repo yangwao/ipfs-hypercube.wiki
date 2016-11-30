@@ -1,5 +1,9 @@
 unpack box
-download image for Odroid C2 here http://de.eu.odroid.in/ubuntu_16.04lts/
+download image for Odroid C2 
+    http://odroid.com/dokuwiki/doku.php?id=en:c2_release_linux_ubuntu (or here
+    http://de.eu.odroid.in/ubuntu_16.04lts/)
+
+pick wisely if you want with UI or without UI (minimal)
 
     [i] ~
     ⫸  unxz ubuntu64-16.04lts-mate-odroid-c2-20161017.img.xz
@@ -16,7 +20,19 @@ download image for Odroid C2 here http://de.eu.odroid.in/ubuntu_16.04lts/
     [i] ~
     ⫸  sudo dd if=ubuntu64-16.04lts-mate-odroid-c2-20161017.img of=/dev/disk2 bs=1m
     dd: /dev/disk2: Resource busy
-    if resource is busy, try unmount it.
     
+if resource is busy, try unmount it w/ `diskutil unmountdisk /dev/disk2` and repeat dd command
+
     [i] ~
     ⫸ sync
+
+    ⫸  ssh root@10.162.12.106
+    root@10.162.12.106's password:
+    Welcome to Ubuntu 16.04.1 LTS (GNU/Linux 3.14.65-73 aarch64)
+
+     * Documentation:  https://help.ubuntu.com
+     * Management:     https://landscape.canonical.com
+     * Support:        https://ubuntu.com/advantage
+    Last login: Wed Nov 30 12:21:21 2016
+    root@odroid64:~# sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
+
