@@ -5,3 +5,5 @@ http://odroid.com/dokuwiki/doku.php?id=en:c2_ubuntu_release_note_v1.2
 https://github.com/mdrjr/odroid-utility/tree/master
 
 https://www.armbian.com/odroid-c2/
+
+https://docs.armbian.com/board_details/odroidc2/
