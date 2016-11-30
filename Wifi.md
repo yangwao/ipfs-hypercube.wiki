@@ -12,8 +12,9 @@ apt-get install linux-headers-c2
 wpa_passphrase essid password
 cp /etc/network/interfaces.d/eth0 /etc/network/interfaces.d/wlx74da38842c55
 edit wlx74da38842c55 file according to your needs, add 
-      wpa-ssid myssid
-      wpa-psk ccb290fd4fe6b22935cbae31449e050edd02ad44627b16ce0151668f5f53c01b
+      
+    wpa-ssid myssid
+    wpa-psk ccb290fd4fe6b22935cbae31449e050edd02ad44627b16ce0151668f5f53c01b
 
 root@odroid64:~/rtl8812AU# ifup wlx74da38842c55
 Internet Systems Consortium DHCP Client 4.3.3
