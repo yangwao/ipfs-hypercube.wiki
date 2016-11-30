@@ -31,3 +31,6 @@ DHCPREQUEST of 10.162.12.108 on wlx74da38842c55 to 255.255.255.255 port 67 (xid=
 DHCPOFFER of 10.162.12.108 from 10.162.12.1
 DHCPACK of 10.162.12.108 from 10.162.12.1
 bound to 10.162.12.108 -- renewal in 114847 seconds.
+
+
+apt-get install network-manager
