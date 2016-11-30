@@ -4,6 +4,7 @@ If you don't need a GUI you may install the minimal Ubuntu / Debian image from O
     sudo apt-get install zram-config
     reboot
 
+    apt install docker.io
     git clone https://github.com/docker/docker
     cd docker
     git checkout 1.12.x
