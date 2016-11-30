@@ -1,3 +1,9 @@
+git clone https://github.com/docker/docker
+cd docker
+sudo make build
+sudo make binary 
+
+
 wget -qO- https://get.docker.com/ | sh
 sudo usermod -aG docker root
 
