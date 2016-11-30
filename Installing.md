@@ -36,3 +36,7 @@ if resource is busy, try unmount it w/ `diskutil unmountdisk /dev/disk2` and rep
     Last login: Wed Nov 30 12:21:21 2016
     root@odroid64:~# sudo apt-get update && sudo apt-get upgrade && sudo apt-get dist-upgrade
 
+    root@odroid64:~# cat /proc/cpuinfo |tail -n 2
+    Hardware	: ODROID-C2
+    Revision	: 020c
+
