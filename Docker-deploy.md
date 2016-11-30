@@ -4,10 +4,11 @@ If you don't need a GUI you may install the minimal Ubuntu / Debian image from O
     sudo apt-get install zram-config
     reboot
 
-git clone https://github.com/docker/docker
-cd docker
-sudo make build
-sudo make binary 
+    git clone https://github.com/docker/docker
+    cd docker
+    git checkout 1.12.x
+    sudo make build
+    sudo make binary 
 
 
 http://forum.odroid.com/viewtopic.php?f=140&t=22671
