@@ -1,1 +1,1 @@
-git clone git://git.drogon.net/wiringPi
+git clone https://github.com/hardkernel/wiringPi.git
