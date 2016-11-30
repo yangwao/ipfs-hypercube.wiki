@@ -1,3 +1,5 @@
+If you don't need a GUI you may install the minimal Ubuntu / Debian image from ODROID for the C2, install Docker from the repository, activate zram and compile Docker 1.12 from source on the C2.
+
 git clone https://github.com/docker/docker
 cd docker
 sudo make build
