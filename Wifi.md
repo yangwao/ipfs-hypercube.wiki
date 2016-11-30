@@ -34,3 +34,6 @@ bound to 10.162.12.108 -- renewal in 114847 seconds.
 
 
 apt-get install network-manager
+
+http://askubuntu.com/questions/461825/connect-to-wifi-from-command-line
+http://unix.stackexchange.com/questions/92799/connecting-to-wifi-network-through-command-line
