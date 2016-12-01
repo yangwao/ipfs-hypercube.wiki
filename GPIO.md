@@ -7,3 +7,8 @@
     gpio mode 0 output
     gpio write 0 1
     gpio write 0 0
+
+For the door @ /etc/rc.local
+
+    /usr/local/bin/gpio mode 0 output
+    /usr/local/bin/gpio write 0 0
