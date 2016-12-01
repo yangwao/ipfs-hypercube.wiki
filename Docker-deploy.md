@@ -24,6 +24,7 @@ chmod +x /usr/local/bin/docker-compose
 
 https://github.com/docker-library/official-images#architectures-other-than-amd64
 
+pip install docker-compose
 
 # WARNING! I don't seem to be running in a Docker container.
 # The result of this command might be an incorrect build, and will not be
