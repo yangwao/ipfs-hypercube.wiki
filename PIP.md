@@ -1,3 +1,3 @@
-https://pip.pypa.io/en/stable/installing/
-https://bootstrap.pypa.io/get-pip.py
-python get-pip.py
+    https://pip.pypa.io/en/stable/installing/
+    https://bootstrap.pypa.io/get-pip.py
+    python get-pip.py
