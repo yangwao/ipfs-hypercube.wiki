@@ -42,4 +42,7 @@ Created binary: bundles/1.12.3/binary-daemon/docker-proxy-1.12.3
 Copying nested executables into bundles/1.12.3/binary-daemon
 
 
-`echo "{ "graph": "/mnt/fit/var/lib/docker" }" > /etc/docker/daemon.json`
+```
+echo "/dev/sda2 /mnt/fit ext4 rw,relatime,data=ordered 0 0" >> /etc/fstab
+echo "{ "graph": "/mnt/fit/var/lib/docker" }" > /etc/docker/daemon.json
+```
