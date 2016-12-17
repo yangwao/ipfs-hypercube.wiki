@@ -25,13 +25,12 @@ chmod +x /usr/local/bin/docker-compose
 https://github.com/docker-library/official-images#architectures-other-than-amd64
 
 pip install docker-compose
+WARNING! I don't seem to be running in a Docker container.
+The result of this command might be an incorrect build, and will not be
+officially supported.
 
-# WARNING! I don't seem to be running in a Docker container.
-# The result of this command might be an incorrect build, and will not be
-# officially supported.
-#
-# Try this instead: make all
-#
+Try this instead: make all
+
 
 ---> Making bundle: binary (in bundles/1.12.3/binary)
 Building: bundles/1.12.3/binary-client/docker-1.12.3
@@ -41,3 +40,6 @@ Created binary: bundles/1.12.3/binary-daemon/dockerd-1.12.3
 Building: bundles/1.12.3/binary-daemon/docker-proxy-1.12.3
 Created binary: bundles/1.12.3/binary-daemon/docker-proxy-1.12.3
 Copying nested executables into bundles/1.12.3/binary-daemon
+
+
+`echo "{ "graph": "/mnt/fit/var/lib/docker" }" > /etc/docker/daemon.json`
