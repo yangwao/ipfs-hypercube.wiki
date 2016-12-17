@@ -44,5 +44,6 @@ Copying nested executables into bundles/1.12.3/binary-daemon
 
 ```
 echo "/dev/sda2 /mnt/fit ext4 rw,relatime,data=ordered 0 0" >> /etc/fstab
+mkdir -p /mnt/fit/var/lib/docker
 echo "{ "graph": "/mnt/fit/var/lib/docker" }" > /etc/docker/daemon.json
 ```
